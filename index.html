@@ -1432,7 +1432,7 @@ function vmMount(host,D,opt){
         if(lv.length===1){base(v.L);return}   // 没有上级地图：直接画，边缘由 softEdge 淡出
         const rw=(v.r[2]-v.r[0])*sc,f=Math.max(18,Math.min(120,0.12*Math.min(rw,(v.r[3]-v.r[1])*sc)));
         if(oc.width!==cv.width||oc.height!==cv.height){oc.width=cv.width;oc.height=cv.height}
-        if(i>0){mctx.globalCompositeOperation="destination-out";mask(mctx,v.r,f);mctx.globalCompositeOperation="source-over"}
+        // 不再先擦掉上级地图：上级擦掉一半、本级又透明一半，叠起来不满，过渡带会露出白纸色（白条）。本级边缘渐隐直接盖在上级上面即可
         octx.setTransform(dpr,0,0,dpr,0,0);octx.clearRect(0,0,W,H);octx.lineJoin="round";octx.lineCap="round";octx.globalCompositeOperation="source-over";
         ctx=octx;octx.fillStyle=css.land;octx.fillRect(0,0,W,H);base(v.L);ctx=mctx;
         octx.globalCompositeOperation="destination-out";maskOut(octx,v.r,f);octx.globalCompositeOperation="source-over";
