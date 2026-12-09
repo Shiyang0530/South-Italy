@@ -8,8 +8,8 @@
 <script>/* 日间/夜间模式：auto 跟随手机设置，light 日间，dark 夜间；所有手帖共用一个设置 */
 (function(){var t="auto";try{t=localStorage.getItem("techo-theme")||"auto"}catch(e){}if(t!=="auto")document.documentElement.setAttribute("data-theme",t)})();</script>
 <link rel="manifest" href="manifest.webmanifest">
-<link rel="icon" href="icon-192.png?v=3">
-<link rel="apple-touch-icon" href="icon-180.png?v=3">
+<link rel="icon" href="icon-192.png?v=4">
+<link rel="apple-touch-icon" href="icon-180.png?v=4">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="那不勒斯手帖">
@@ -797,7 +797,7 @@ figure.nolab .labs{display:none}
 
 
 <header class="bar">
-  <button class="brand" id="home"><span class="seal"><svg viewBox="0 0 28 28" aria-hidden="true"><rect width="28" height="28" rx="5" fill="#B8553F"/><text x="14" y="20.5" text-anchor="middle" font-size="17" fill="#FCF9F3" font-family="Ma Shan Zheng,serif">那</text></svg></span><span class="bt"><b>那不勒斯旅行手帖</b><small>NAPLES · TRAVEL NOTEBOOK</small></span></button>
+  <button class="brand" id="home"><span class="seal"><img src="data:image/webp;base64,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" alt="" width="28" height="28" style="border-radius:6px;background:#fff;display:block"></span><span class="bt"><b>那不勒斯旅行手帖</b><small>NAPLES · TRAVEL NOTEBOOK</small></span></button>
   <button class="btn back" id="backBtn" disabled aria-label="回到刚才浏览的页面">‹ 返回</button><button class="btn" id="tocBtn">目录</button>
   <button class="btn" data-route="mytags">我的标签 <span class="mono" id="myCnt"></span></button><button class="btn" data-route="plan">旅行计划</button><button class="btn" id="assetBtn">图片素材</button>
   <div class="search">
@@ -981,7 +981,7 @@ if(!AP.regions||typeof AP.regions!=="object")AP.regions={};Object.keys(AP.region
 const apSave=()=>{try{localStorage.setItem((CFG.id+"-autoplan"),JSON.stringify(AP))}catch(e){}};
 let AP_RES=null,AP_SEED=1;
 const km=(a,b)=>{const R=6371,t=Math.PI/180,dl=(b[0]-a[0])*t,dn=(b[1]-a[1])*t,x=Math.sin(dl/2)**2+Math.cos(a[0]*t)*Math.cos(b[0]*t)*Math.sin(dn/2)**2;return 2*R*Math.asin(Math.sqrt(x))};
-function apTravel(a,b,mode,remote){const d=km(a,b)*1.25;if(mode==="car"&&d>=1.1){const m=drvMin(a,b);if(m!=null)return Math.round((m+10)/5)*5}if(d<1.1)return Math.round(d*14+4);
+function apTravel0(a,b,mode,remote){const d=km(a,b)*1.25;if(mode==="car"&&d>=1.1){const m=drvMin(a,b);if(m!=null)return Math.round((m+10)/5)*5}if(d<1.1)return Math.round(d*14+4);
   let t=mode==="car"?(d<15?14+d*2.4:18+d*1.15)+8:(d<12?18+d*2.7:28+d*1.3);if(remote&&mode!=="car")t+=40;return Math.round(t/5)*5}
 const apMonth=d=>{const t=new Date(d+"T00:00:00");return t.getMonth()+1+(t.getDate()-1)/31};
 function apDays(s,e){const a=[];if(!s)return a;let t=new Date(s+"T00:00:00");const end=new Date((e||s)+"T00:00:00");while(t<=end&&a.length<21){a.push(t.toISOString().slice(0,10).replace(/^(\d+)-(\d+)-(\d+)$/,(m,y,mo,da)=>`${y}-${mo}-${da}`));t=new Date(t.getTime()+86400000)}
@@ -1117,7 +1117,7 @@ function apGenerate(){
   return {days,plan,meta,base,baseWhy:AD||Object.keys(regDay).length?"按区域分段住宿，每段住在中心城镇；换住处的日子已预留路上的时间":baseWhy,segs:AD?AD.segs:(()=>{const nm=d=>AP_SUBLBL[regDay[d]]||AP_HUBN[regDay[d]]||AP_REGIONS[regDay[d]]||"";const o=[];let i=0;while(i<days.length){const n=nm(days[i]);let j=i;while(j+1<days.length&&nm(days[j+1])===n)j++;if(n)o.push(`第${i+1}${j>i?"–"+(j+1):""}天 ${n}`);i=j+1}return o.join(" → ")})(),warn,opt:JSON.parse(JSON.stringify(AP))};
 }
 function apDayCalc(ordered,eve,B,pace,mode,rg,cx){
-    cx=cx||{pre:[],post:[]};let t=cx.start!=null?cx.start:pace.start,p=B,lunch=t>=14*60;const rows=[...(cx.pre||[])];
+    cx=cx||{pre:[],post:[]};let t=cx.start!=null?cx.start:pace.start,p=cx.B0||B,lunch=t>=14*60;const rows=[...(cx.pre||[])];
     const hn=[],note0=hn;ordered.forEach(x=>{const tr=apTravel(p,x.g,mode,x.remote);let ta=t+tr,lu=null;if(!lunch&&ta>=12*60){lu={lunch:1,at:ta};ta+=60}ta=Math.ceil(ta/5)*5;
       /* 开放时间：早到就等开门；过了最晚入场或当天闭馆就不排，写进提醒；任何景点都不排到 22 点以后（夜间活动除外） */
       const H=ohOf(x.id,cx.date),N=NODES[x.id].n;let dur=x.dur,wait=0,cut="";
@@ -1127,10 +1127,10 @@ function apDayCalc(ordered,eve,B,pace,mode,rg,cx){
       if(!(x.f||"").includes("n")&&ta>=22*60){hn.push(`${N}要排到 22 点以后，这一天安排太满，挪到别的日子`);return}
       if(H&&ta+dur>H.c){dur=Math.max(15,H.c-ta);cut=`${hm(H.c)} 关门，只能看约 ${dur} 分钟`}
       if(lu){rows.push(lu);lunch=true}
-      rows.push({id:x.id,at:ta,dur,tr,ev:x.ev||"",wait,cut});t=ta+dur;p=x.g;
+      rows.push({id:x.id,at:ta,dur,tr,ev:x.ev||"",wait,cut,lt:apLeg(p,x.g,mode,x.remote).txt});t=ta+dur;p=x.g;
       if(!lunch&&t>=12*60+30){rows.push({lunch:1,at:t});t+=60;lunch=true}});
     if(eve&&t+apTravel(p,eve.g,mode,false)>23*60){note0.push(`${NODES[eve.id].n}太晚了，排不下`);eve=null}if(eve){const tr=apTravel(p,eve.g,mode,false);t=Math.ceil(Math.max(t+tr,18*60)/5)*5;rows.push({id:eve.id,at:t,dur:eve.dur,tr,ev:eve.ev||"",eve:1});p=eve.g}
-    const back=apTravel(p,B,mode,false);
+    const back=apTravel(p,B,mode,false),bl=apLeg(p,B,mode,false);if(bl.txt&&islOf(p)&&!islOf(B)&&t>19*60)hn.push("从岛上回来的最后一班船夏季大约 19:00–20:00、冬季更早，注意时间");
     const all=[...ordered,...(eve?[eve]:[])];const tight=cx.post&&cx.post.length&&t+back>cx.post[0].at;
     rows.push(...(cx.post||[]));
     const idset=new Set();all.forEach(x=>{idset.add(x.id);let n=NODES[x.id];while(n&&n.depth>1){idset.add(n.id);n=n.parent}});
@@ -1141,7 +1141,7 @@ function apDayCalc(ordered,eve,B,pace,mode,rg,cx){
     if(rg)note.unshift(`这一天专门安排「${AP_REGIONS[rg]}」，建议当晚住在${DAYHUBN||AP_HUBN[rg]||AP_REGIONS[rg]}附近`);
     if(tight)note.unshift("离开日时间偏紧，建议删掉一两个景点");
     if(cx.arr&&!ordered.length)note.unshift(eve?"到达日：入住后晚上在附近走走":"到达日：抵达后先入住休息");
-    return {rows,back,food,note,dep:cx.dep?1:0}}
+    return {rows,back,backTxt:bl.txt,food,note,dep:cx.dep?1:0}}
 const AP_PLACES=CFG.ap.AP_PLACES;
 const apZone=g=>km(g,[34.68,135.82])<12?"na":km(g,[34.69,135.50])<15?"os":"ky";
 const toMin=s=>{const m=/^(\d{1,2}):(\d{2})/.exec(s||"");return m?+m[1]*60+ +m[2]:null};
@@ -1166,18 +1166,18 @@ function apResched(d){const r=AP_RES;if(!r||!r.plan[d])return;const old=r.meta[d
 function apSugg(q,all){q=(q||"").trim().toLowerCase();if(!q)return [];const out=[];
   for(const id of (all?Object.keys(NODES).filter(k=>NODES[k].depth>=2):Object.keys(PLANDATA))){const n=NODES[id];if(!n)continue;const hay=[n.n,n.ja||"",id].join(" ").toLowerCase();if(hay.includes(q))out.push(id);if(out.length>=8)break}
   return out}
-function planCalc(d){const v=PV.v[PV.cur]||{},o=v.opt||{},pace=AP_PACE[o.pace]||AP_PACE.mid,mode=DMODE[d]||o.mode||"public",B=(DBASE[d]&&AP_HUB[DBASE[d]])||(((v.meta||{})[d]||{}).bg)||(dayReg(d)&&AP_HUB[dayReg(d)])||((AP_BASES[o.baseRes]||AP_BASES[o.base]||{}).g)||(AP_BASES.zurich||Object.values(AP_BASES).find(b=>b.g)).g;
+function planCalc(d){const v=PV.v[PV.cur]||{},o=v.opt||{},pace=AP_PACE[o.pace]||AP_PACE.mid,mode=DMODE[d]||o.mode||"public",B=lodg(d).g;
   const M=(v.meta||{})[d]||{};const eveIds=new Set((M.rows||[]).filter(r=>r.eve).map(r=>r.id));const evs={};(M.rows||[]).forEach(r=>{if(r.id&&r.ev)evs[r.id]=r.ev});
   const pts=(PLAN[d]||[]).map(id=>{let n=NODES[id],pd=null;while(n&&!(pd=PLANDATA[n.id]))n=n.parent;if(!pd)return null;const own=PLANDATA[id];return {id,g:[pd[0],pd[1]],dur:own?own[2]:30,f:own?own[3]:"",remote:pd[3].includes("r"),ev:evs[id]||""}}).filter(Boolean);
   let eve=null;if(pts.length>1&&eveIds.has(pts[pts.length-1].id))eve=pts.pop();
-  const cx=apDayCtx(d,planDates(),o,B,pace);
+  const cx=apDayCtx(d,planDates(),o,B,pace);{const pd=prevDate(d);if(pd)cx.B0=lodg(pd).g}
   return Object.assign(apDayCalc(pts,eve,B,pace,mode,M.rg,cx),{rg:M.rg})}
 const liveMeta=()=>{const o={};planDates().forEach(d=>o[d]=planCalc(d));return o};
 const durTx=m=>m>=60?(m/60).toFixed(m%60?1:0)+" 小时":m+" 分钟";
 function planDayHtml(d){return drvModeBar(d)+planDayHtml0(d)}
 function planDayHtml0(d){const M=planCalc(d),ids=PLAN[d],seen=new Set();const n=ids.length;const car=(DMODE[d]||"public")==="car";
-  const row=(id,r)=>{const k=ids.indexOf(id),N=NODES[id];seen.add(id);return `<li class="apsw${r&&r.eve?" eve":""}" data-apid="${id}" data-apd="${d}"><time>${r?hm(r.at):"—"}</time><span><button class="mylink" data-go="${id}"><b>${esc(N.n)}</b></button>${isVisited(id)?`<span class="vmini">✓ 已去过</span>`:""}${r&&r.ev?`<em class="apev">${esc(r.ev)}</em>`:""}<small>${r?`游览约 ${durTx(r.dur)} · ${car?"开车":"前往"}约 ${r.tr} 分钟${r.eve?" · 晚间":""}${r.wait?` · 早到了，等开门约 ${r.wait} 分钟`:""}${r.cut?" · ⚠ "+r.cut:""}`:esc(N.disp.slice(0,-1).join(" › "))}</small>${car&&r?drvParkHtml(id):""}</span><span class="pmv"><button data-planmv="${d}|${id}|-1" aria-label="上移"${k?"":" disabled"}>↑</button><button data-planmv="${d}|${id}|1" aria-label="下移"${k<n-1?"":" disabled"}>↓</button></span><button class="apx" data-planrm2="${d}|${id}" aria-label="删除">删除</button></li>`};
-  const bn=baseName(d),st=M.rows.find(r=>r.id),how=car?"开车":"公共交通";let h=`<ol class="apday pl">${st&&!M.rows.some(r=>r.mv&&r.at<=st.at)?`<li class="lunch mv home"><time>${hm(st.at-st.tr)}</time><span>🏠 从住处（${esc(bn)}）出发 · ${how}约 ${st.tr} 分钟到第一站</span></li>`:""}${M.rows.map(r=>r.mv?`<li class="lunch mv"><time>${hm(r.at)}</time><span>${esc(r.txt)}${r.go&&NODES[r.go]?` <button class="mylink" data-go="${r.go}">查看列车 →</button>`:""}</span></li>`:r.lunch?`<li class="lunch"><time>${hm(r.at)}</time><span>午餐 · 约 1 小时${car?drvEat(M.rows,r):""}</span></li>`:row(r.id,r)).join("")}${ids.filter(id=>!seen.has(id)).map(id=>row(id,null)).join("")}${(()=>{const L=M.rows.filter(r=>!r.mv&&!r.lunch).slice(-1)[0];if(!L||M.dep)return "";const t0=L.at+(L.dur||60);return `<li class="lunch mv home"><time>${hm(t0)}</time><span>🏠 返回住处（${esc(bn)}）· ${how}约 ${M.back} 分钟，约 ${hm(t0+M.back)} 到</span></li>`})()}</ol>`;
+  const row=(id,r)=>{const k=ids.indexOf(id),N=NODES[id];seen.add(id);return `<li class="apsw${r&&r.eve?" eve":""}" data-apid="${id}" data-apd="${d}"><time>${r?hm(r.at):"—"}</time><span><button class="mylink" data-go="${id}"><b>${esc(N.n)}</b></button>${isVisited(id)?`<span class="vmini">✓ 已去过</span>`:""}${r&&r.ev?`<em class="apev">${esc(r.ev)}</em>`:""}<small>${r?`游览约 ${durTx(r.dur)} · ${r.lt&&st&&st.id===r.id&&!M.rows.some(q=>q.mv&&q.at<=r.at)?"路线见上一行":r.lt?esc(r.lt):`${car?"开车":"前往"}约 ${r.tr} 分钟`}${r.eve?" · 晚间":""}${r.wait?` · 早到了，等开门约 ${r.wait} 分钟`:""}${r.cut?" · ⚠ "+r.cut:""}`:esc(N.disp.slice(0,-1).join(" › "))}</small>${car&&r?drvParkHtml(id):""}</span><span class="pmv"><button data-planmv="${d}|${id}|-1" aria-label="上移"${k?"":" disabled"}>↑</button><button data-planmv="${d}|${id}|1" aria-label="下移"${k<n-1?"":" disabled"}>↓</button></span><button class="apx" data-planrm2="${d}|${id}" aria-label="删除">删除</button></li>`};
+  const bn=lodg(d).n,bn0=(prevDate(d)?lodg(prevDate(d)):lodg(d)).n,st=M.rows.find(r=>r.id),how=car?"开车":"公共交通";let h=`<ol class="apday pl">${st&&!M.rows.some(r=>r.mv&&r.at<=st.at)?`<li class="lunch mv home"><time>${hm(st.at-st.tr)}</time><span>🏠 从住处（${esc(bn0)}）出发 · ${st.lt?esc(st.lt):how+"约 "+st.tr+" 分钟"}到第一站</span></li>`:""}${M.rows.map(r=>r.mv?`<li class="lunch mv"><time>${hm(r.at)}</time><span>${esc(r.txt)}${r.go&&NODES[r.go]?` <button class="mylink" data-go="${r.go}">查看列车 →</button>`:""}</span></li>`:r.lunch?`<li class="lunch"><time>${hm(r.at)}</time><span>午餐 · 约 1 小时${car?drvEat(M.rows,r):""}</span></li>`:row(r.id,r)).join("")}${ids.filter(id=>!seen.has(id)).map(id=>row(id,null)).join("")}${(()=>{const L=M.rows.filter(r=>!r.mv&&!r.lunch).slice(-1)[0];if(!L||M.dep)return "";const t0=L.at+(L.dur||60);return `<li class="lunch mv home"><time>${hm(t0)}</time><span>🏠 返回住处（${esc(bn)}）· ${M.backTxt?esc(M.backTxt):how+"约 "+M.back+" 分钟"}，约 ${hm(t0+M.back)} 到</span></li>`})()}</ol>`;
   h+=`<div class="apadd"><input data-plaaddin="${d}" placeholder="＋ 添加景点，输入名称…" autocomplete="off"><div class="apsug" data-apsug="p${d}"></div></div>`;
   if(M.food&&M.food.length)h+=`<div class="apfood">当地美食：${M.food.map(k=>`<button class="tag" data-route="term-${k}">${esc(TERMS_[k].n)}</button>`).join("")}</div>`;
   if(M.note&&M.note.length)h+=`<p class="scnote">${M.note.map(esc).join("；")}</p>`;
@@ -1243,7 +1243,7 @@ function drvModeBar(d){const ar=dayReg(d),cb=DBASE[d]||"";const sel=`<label clas
 const drvGeo=id=>{let n=NODES[id],pd=null;while(n&&!(pd=PLANDATA[n.id]))n=n.parent;return pd?[pd[0],pd[1]]:null};
 function drvPark(id){let n=NODES[id];while(n){if(DRV.park[n.id])return DRV.park[n.id];n=n.parent}return null}
 const drvNav=(g,t)=>`<a class="mylink" href="https://www.google.com/maps/dir/?api=1&destination=${g[0]},${g[1]}&travelmode=driving" target="_blank" rel="noopener">${t} ↗</a>`;
-function drvParkHtml(id){const P=drvPark(id);if(!P||!P.length)return `<small class="dpark">🅿 附近没有收录停车场，建议停在住处坐公共交通过来</small>`;
+function drvParkHtml(id){const g0=drvGeo(id);if(g0&&islOf(g0))return `<small class="dpark">🚗 岛上不能开外地车：车停在码头附近，上岛后打车或坐小巴</small>`;const P=drvPark(id);if(!P||!P.length)return `<small class="dpark">🅿 附近没有收录停车场，建议停在住处坐公共交通过来</small>`;
   return `<small class="dpark">🅿 ${P.slice(0,2).map(p=>`${esc(p[0])}${p[3]?"（"+esc(p[3])+"）":""}${p[4]?"，步行约 "+p[4]+" 分钟":""} · ${drvNav([p[1],p[2]],"导航")}`).join("<br>🅿 ")}</small>`}
 function drvNear(g,kind,max){return ZN().filter(z=>z[kind]).map(z=>({z,d:km(g,(z.stay&&kind==="stay"?z.stay.g:z.g))})).filter(x=>x.d<=max).sort((a,b)=>a.d-b.d)}
 const drvZ=z=>`<button class="mylink" data-go="${z.l3||z.reg}">${esc(z.n)}</button>`;
@@ -1283,6 +1283,28 @@ function ohOf(id,date){let n=NODES[id],h=null;while(n&&!(h=PLANDATA[n.id]&&PLAND
   const mo=date?+date.slice(5,7):7,win=mo>=11||mo<=3,o=win?h[2]:h[0],c=win?h[3]:h[1];
   const wd=date?new Date(date+"T12:00:00").getDay():null;
   return {o,c,last:c-h[4],closed:wd!=null&&(h[5]>>wd)&1?WD[wd]:""}}
+
+/* 住处与海岛（2026-12-09）：每天早上从前一晚的住处出发，晚上回到当晚的住处；住处按大区算（大区中心的城镇）。
+   去卡普里、伊斯基亚、普罗奇达要先到码头坐船：自驾时车停在码头，岛上打车或坐小巴。 */
+const ISL=[["capri",[40.53,14.19,40.575,14.27],[40.5560,14.2390],"卡普里大码头"],["ischia",[40.69,13.84,40.775,13.97],[40.7460,13.9420],"伊斯基亚港"],["procida",[40.745,13.99,40.78,14.04],[40.7650,14.0280],"普罗奇达大码头"]];
+const PORTS={napoli:["那不勒斯贝韦雷洛码头",[40.8380,14.2560]],sorrento:["索伦托小码头",[40.6290,14.3760]],pozzuoli:["波佐利港",[40.8195,14.1215]]};
+const FERRY={capri:{napoli:50,sorrento:25},ischia:{napoli:60,pozzuoli:55},procida:{napoli:40,pozzuoli:35}};
+const islOf=g=>g&&ISL.find(x=>g[0]>=x[1][0]&&g[0]<=x[1][2]&&g[1]>=x[1][1]&&g[1]<=x[1][3])||null;
+function apLeg(a,b,mode,remote){const ia=islOf(a),ib=islOf(b),car=mode==="car";
+  if(!ia&&!ib)return {min:apTravel0(a,b,mode,remote),txt:null};
+  if(ia&&ia===ib){const t=Math.max(5,Math.round(apTravel0(a,b,"public",false)/5)*5);return {min:t,txt:car?`岛上打车或坐小巴约 ${t} 分钟`:null}}
+  if(ia&&ib){const x=apLeg(a,PORTS.napoli[1],mode,false),y=apLeg(PORTS.napoli[1],b,mode,false);return {min:x.min+y.min,txt:x.txt+"；"+y.txt}}
+  const I=ia||ib,land=ia?b:a,isl=ia?a:b;let best=null;
+  Object.entries(FERRY[I[0]]).forEach(([pk,f])=>{const P=PORTS[pk],t1=apTravel0(land,P[1],mode,false),t3=apTravel0(I[2],isl,"public",false),tot=t1+(car?25:15)+f+t3;if(!best||tot<best.tot)best={tot,P,f,t1,t3}});
+  const L1=`${car?"开车":"坐车"}约 ${best.t1} 分钟到${best.P[0]}${car?"，车停在码头附近":""}`,F=`坐船约 ${best.f} 分钟`,L3=`${car?"打车或坐小巴":"坐小巴或缆车"}约 ${best.t3} 分钟`;
+  return {min:Math.round(best.tot/5)*5,txt:ib?`${L1}，${F}到${I[3]}，再${L3}`:`${L3}到${I[3]}，${F}到${best.P[0]}，再${car?"取车开约":"坐车约"} ${best.t1} 分钟`}}
+function apTravel(a,b,mode,remote){return apLeg(a,b,mode,remote).min}
+function prevDate(d){const ds=planDates(),i=ds.indexOf(d);return i>0?ds[i-1]:null}
+function lodg(d){const v=PV.v[PV.cur]||{},o=v.opt||{},k=DBASE[d]||null;
+  if(k&&AP_HUB[k])return {g:AP_HUB[k],n:AP_TOPDATA[k][2]};
+  const bg=((v.meta||{})[d]||{}).bg;if(bg){let nk=null,nd=15;Object.keys(AP_TOPDATA).forEach(x=>{const dd=km(bg,AP_HUB[x]);if(dd<nd){nd=dd;nk=x}});return {g:bg,n:nk?AP_TOPDATA[nk][2]:"住处"}}
+  const r=dayReg(d);if(r&&AP_HUB[r])return {g:AP_HUB[r],n:AP_TOPDATA[r][2]};
+  const b=AP_BASES[o.baseRes]||AP_BASES[o.base]||AP_BASES.zurich||Object.values(AP_BASES).find(x=>x.g);return {g:b.g,n:b.n||"住处"}}
 /* ===== 矢量导览图（规范第十三部分）：书里存压缩矢量数据，手机现场画成插画风 =====
    数据：VMAPS[节点键] = {u: "map/{编号}_map.json"}，由 techo/tools/map/build_spotmap.py 生成（GitHub Actions）。
    用法：页面里放 <div class="vm" data-vm="节点键" data-focus="子节点键">，render() 之后调用 vmMountAll()。 */
