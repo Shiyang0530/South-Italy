@@ -1879,7 +1879,7 @@ function imgMap(n,focus){
 }
 function aiNote(u,label,k){const T=k==="diag"?"示意图由 AI 创建，结构仅供理解；":k==="art"?"无可商用图片，图片由 AI 创建，细节与实物可能不同；":"无商用图片，AI 生成插画仅供参考。",L=k?"真实图片请点击链接搜索 ↗":`请访问该链接查看${label?esc(label):""}照片 ↗`;return `<div class="ainote">${T}${u?`<a href="${esc(extURL(u))}" target="_blank" rel="noopener">${L}</a>${engSel()}`:""}</div>`}
 function aiQ(n){return n.ext||("https://www.google.com/search?tbm=isch&q="+encodeURIComponent(n.ja||n.n||""))}
-function cap(c){return c.ai?`插画 · ${esc(c.by)}`:`${esc(c.by)} · <a href="${esc(c.u)}" target="_blank" rel="noopener">${esc(c.lic)}</a> · Wikimedia Commons`}
+function cap(c){return c.ai?`${c.ak==="diag"?"示意图（结构仅供理解）":"插画"} · ${esc(c.by)}`:`${esc(c.by)} · <a href="${esc(c.u)}" target="_blank" rel="noopener">${esc(c.lic)}</a> · Wikimedia Commons`}
 function engSel(){return `<label class="eng">用 <select data-eng aria-label="选择搜索引擎">${Object.entries(ENGINES).map(([k,v])=>`<option value="${k}"${k===ENGINE?" selected":""}>${v[0]}</option>`).join("")}</select></label>`}
 function extURL(u){let q=u;try{const x=new URL(u);q=x.searchParams.get("q")||u}catch(e){}return ENGINE==="google"?"https://www.google.com/search?tbm=isch&q="+encodeURIComponent(q):ENGINE==="bing"?"https://www.bing.com/images/search?q="+encodeURIComponent(q):ENGINE==="baidu"?"https://image.baidu.com/search/index?tn=baiduimage&word="+encodeURIComponent(q):ENGINE==="yahoojp"?"https://search.yahoo.co.jp/image/search?p="+encodeURIComponent(q):"https://duckduckgo.com/?ia=images&iax=images&q="+encodeURIComponent(q)}
 function extBox(u,label){return `<div class="extph"><b>暂无可商用的图片</b><a href="${esc(extURL(u))}" target="_blank" rel="noopener">请访问该链接查看${label?esc(label):""}照片 ↗</a>${engSel()}</div>`}
@@ -1908,7 +1908,7 @@ document.addEventListener("click",e=>{const b=e.target.closest(".szoom");if(!b)r
 function photo(n,small){return photo0(n,small)+seasonStrip(n)+seasonCal(n)}
 function photo0(n,small){
   const a=IMG[n.id]||[];
-  if(!a.length&&n.ph&&CIMG[n.ph]){const c=CIMG[n.ph];return `<figure class="photo hero${small?" small":""}${c.ai?" ai":""}"><img src="${c.src}" alt="${esc(n.n)}"><figcaption>${c.ai?`插画 · ${esc(c.by)}`:`${esc(c.by)} · <a href="${esc(c.u)}" target="_blank" rel="noopener">${esc(c.lic)}</a> · Wikimedia Commons`}</figcaption>${c.ai?aiNote(aiQ(n),"",c.ak):""}</figure>`}
+  if(!a.length&&n.ph&&CIMG[n.ph]){const c=CIMG[n.ph];return `<figure class="photo hero${small?" small":""}${c.ai?" ai":""}"><img src="${c.src}" alt="${esc(n.n)}"><figcaption>${c.ai?`${c.ak==="diag"?"示意图（结构仅供理解）":"插画"} · ${esc(c.by)}`:`${esc(c.by)} · <a href="${esc(c.u)}" target="_blank" rel="noopener">${esc(c.lic)}</a> · Wikimedia Commons`}</figcaption>${c.ai?aiNote(aiQ(n),"",c.ak):""}</figure>`}
   if(!a.length&&n.ext)return `<div class="photo${small?" small":""} ext">${extBox(n.ext,"")}</div>`;
   if(!a.length&&!CFG.feat.devPh)return "";   // 成书不显示「放入照片」占位（编辑时在配置里开 feat.devPh）
   if(!a.length)return `<div class="photo${small?" small":""}"><div class="ph">在这个文件夹放入照片<span class="mono">${CFG.folder}${n.key?"\\"+n.folders.join("\\"):""}</span></div></div>`;
